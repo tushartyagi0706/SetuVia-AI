@@ -41,3 +41,16 @@ setuvia-backend/
    ```bash
    uvicorn app.main:app --reload --port 8000
    ```
+## Team & Contributions
+
+- **Tushar Tyagi ([@tushartyagi0706](https://github.com/tushartyagi0706))** — Project Lead & Backend / Full-Stack Integration  
+  FastAPI APIs, validation, system architecture, and frontend–backend integration.
+
+- **Riddhi Sharma ([@sharmaariddhi12](https://github.com/sharmaariddhi12))** — Team Lead & Frontend Development  
+  React UI, Traveller Flow, Stay Discovery, Itinerary, and Host Dashboard.
+
+- **Sakshi Singh ([@Sakshi-Singh-17](https://github.com/Sakshi-Singh-17))** — Database & Data Management  
+  MongoDB Atlas, travel datasets, data cleaning, and database management.
+
+- **Tanisha Rawat ([@tanisharwt10](https://github.com/tanisharwt10))** — AI & Recommendation Engine  
+  Recommendation Engine, Gemini integration, itinerary generation, and modification.
